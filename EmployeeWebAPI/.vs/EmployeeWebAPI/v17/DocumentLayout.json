@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/APIEmployeeDB/True/SqlTable/dbo.Departments.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/APIEmployeeDB/True/SqlTable/dbo.Employees.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\migrations\\20251206170851_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\migrations\\20251206170851_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\models\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\models\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\models\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\models\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\models\\repositories\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\models\\repositories\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\models\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\models\\repositories\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\mesclasses\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|solutionrelative:mesclasses\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\mesclasses\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|solutionrelative:mesclasses\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\mesclasses\\mesclasses.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7DF1E60E-9A42-4574-B0F7-740C1554FEA5}|MesClasses\\MesClasses.csproj|solutionrelative:mesclasses\\mesclasses.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|c:\\users\\lenovo\\source\\repos\\projet web blazor webassembly\\employeewebapi\\employeewebapi\\employeewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F7E32821-3261-4011-B1DB-2967ADD88E98}|EmployeeWebAPI\\EmployeeWebAPI.csproj|solutionrelative:employeewebapi\\employeewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Departments [Donn\u00E9es]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/APIEmployeeDB/True/SqlTable/dbo.Departments.sql",
+              "ToolTip": "dbo.Departments [Donn\u00E9es]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-06T17:49:44.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Employees [Donn\u00E9es]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/APIEmployeeDB/True/SqlTable/dbo.Employees.sql",
+              "ToolTip": "dbo.Employees [Donn\u00E9es]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-06T17:49:24.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:31:12.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "MesClasses\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\Models\\Department.cs",
+              "RelativeToolTip": "MesClasses\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:14:33.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MesClasses.csproj",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\MesClasses.csproj",
+              "RelativeDocumentMoniker": "MesClasses\\MesClasses.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\MesClasses.csproj",
+              "RelativeToolTip": "MesClasses\\MesClasses.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-06T17:13:23.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251206170851_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Migrations\\20251206170851_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Migrations\\20251206170851_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Migrations\\20251206170851_InitialCreate.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Migrations\\20251206170851_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:08:51.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T20:58:00.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Models\\Repositories\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Models\\Repositories\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAzwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:04:23.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeWebAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T09:01:31.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:59:30.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T09:02:39.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Models\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Models\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:36:08.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MesClasses\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\MesClasses\\Models\\Employee.cs",
+              "RelativeToolTip": "MesClasses\\Models\\Employee.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T08:27:30.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Models\\Repositories\\IDepartmentRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\IDepartmentRepository.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Models\\Repositories\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:33:18.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Models\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Models\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Models\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:07:54.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EmployeeWebAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T21:14:04.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeWebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\EmployeeWebAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeWebAPI\\EmployeeWebAPI.csproj",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeWebAPI\\EmployeeWebAPI\\EmployeeWebAPI.csproj",
+              "RelativeToolTip": "EmployeeWebAPI\\EmployeeWebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-22T08:52:00.66Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
