@@ -1,68 +1,46 @@
-﻿@page "/DeleteEmployee/{id}"
+﻿@page "/deleteemployee/{id:int}"
+@using EmployeeManagement.Models
 @inherits BlazorApp_EmployeeList.Pages.DeleteEmployeeBase
 
-<EditForm Model="@Employee">
-    <h3>Supprimer un Employé</h3>
-    <hr />
-    <ValidationSummary />
+<h3>Delete Employee</h3>
+<hr />
 
-    <div class="form-group row">
-        <label for="firstName" class="col-sm-2 col-form-label">First Name</label>
-        <div class="col-sm-10">
-            <InputText id="firstName" class="form-control" placeholder="First Name"
-                       @bind-Value="Employee.FirstName" />
-            <ValidationMessage For="@(() => Employee.FirstName)" />
+@if (Employee == null)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <EditForm Model="@Employee">
+        <div class="form-group">
+            <label>First Name</label>
+            <InputText class="form-control" @bind-Value="Employee.FirstName" disabled />
         </div>
-    </div>
 
-    <div class="form-group row">
-        <label for="lastName" class="col-sm-2 col-form-label">Last Name</label>
-        <div class="col-sm-10">
-            <InputText id="lastName" class="form-control" placeholder="Last Name"
-                       @bind-Value="Employee.LastName" />
-            <ValidationMessage For="@(() => Employee.LastName)" />
+        <div class="form-group">
+            <label>Last Name</label>
+            <InputText class="form-control" @bind-Value="Employee.LastName" disabled />
         </div>
-    </div>
 
-    <div class="form-group row">
-        <label for="email" class="col-sm-2 col-form-label">Email</label>
-        <div class="col-sm-10">
-            <InputText id="email" class="form-control" placeholder="Email"
-                       @bind-Value="Employee.Email" />
-            <ValidationMessage For="@(() => Employee.Email)" />
+        <div class="form-group">
+            <label>Email</label>
+            <InputText class="form-control" @bind-Value="Employee.Email" disabled />
         </div>
-    </div>
 
-    <div class="form-group row">
-        <label for="department" class="col-sm-2 col-form-label">Department</label>
-        <div class="col-sm-10">
-            <InputSelect id="department" @bind-Value="DepartmentId" class="form-control">
+        <div class="form-group">
+            <label>Department</label>
+            <InputSelect class="form-control" @bind-Value="Employee.DepartmentId" disabled>
                 @foreach (var dept in Departments)
                 {
                     <option value="@dept.DepartmentId">@dept.DepartmentName</option>
                 }
             </InputSelect>
         </div>
-    </div>
 
-    <div class="form-group row">
-        <label for="gender" class="col-sm-2 col-form-label">Gender</label>
-        <div class="col-sm-10">
-            <InputSelect @bind-Value="Employee.Gender" class="form-control">
-                @foreach (var gender in Enum.GetValues(typeof(Gender)))
-                {
-                    <option value="@gender">@gender</option>
-                }
-            </InputSelect>
-        </div>
-    </div>
+        <button type="button" class="btn btn-danger" @onclick="Delete_Click">
+            Confirm Delete
+        </button>
 
-    <div class="form-group row">
-        <label for="dateOfBirth" class="col-sm-2 col-form-label">Date Of Birth</label>
-        <div class="col-sm-10">
-            <InputDate @bind-Value="Employee.DateOfBrith" class="form-control" />
-        </div>
-    </div>
-
-    <button class="btn btn-danger" type="button" @onclick="Delete_Click">Delete</button>
-</EditForm>
+        <a href="/EmployeeList" class="btn btn-secondary ms-2">Cancel</a>
+    </EditForm>
+}

@@ -9,3 +9,27 @@ C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeManagement.We
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\refint\EmployeeManagement.Models.dll
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.pdb
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\ref\EmployeeManagement.Models.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.deps.json
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.pdb
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfoInputs.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfo.cs
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.csproj.CoreCompileInputs.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.sourcelink.json
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\refint\EmployeeManagement.Models.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.pdb
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\ref\EmployeeManagement.Models.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.deps.json
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.pdb
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.sourcelink.json
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\refint\EmployeeManagement.Models.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.pdb
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Models\obj\Debug\net8.0\ref\EmployeeManagement.Models.dll

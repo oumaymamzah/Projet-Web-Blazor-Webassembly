@@ -1,32 +1,27 @@
-﻿@page "/EmployeeDetails/{id}"
-@page "/EmployeeDetails"
+﻿@page "/employeedetails/{id:int}"
+@using EmployeeManagement.Models
 @inherits BlazorApp_EmployeeList.Pages.EmployeeDetailsBase
 
 @if (Employee == null || Employee.Department == null)
 {
-    <div class="spinner"></div>
+    <p>Loading...</p>
 }
 else
 {
-    <div class="row justify-content-center m-3">
-        <div class="col-sm-8">
-            <div class="card">
-                <div class="card-header">
-                    <h1>@Employee.FirstName @Employee.LastName</h1>
-                </div>
-                <div class="card-body text-center">
-                    <img class="card-img-top" src="@Employee.PhotoPath" />
-                    <h4>Employee ID : @Employee.EmployeeId</h4>
-                    <h4>Email : @Employee.Email</h4>
-                    <h4>BirthDate : @Employee.DateOfBrith.ToShortDateString()</h4>
-                    <h4>Departement : @Employee.Department.DepartmentName</h4>
-                </div>
-                <div class="card-footer text-center">
-                    <a href="/" class="btn btn-primary">Back</a>
-                    <a href="@($"editemployee/{Employee.EmployeeId}")" class="btn btn-primary">Edit</a>
-                    <a href="@($"deleteemployee/{Employee.EmployeeId}")" class="btn btn-danger">Delete</a>
-                </div>
-            </div>
+    <div class="card mx-auto mt-4" style="max-width: 500px;">
+        <img class="card-img-top" src="@Employee.PhotoPath" />
+
+        <div class="card-body">
+            <h3>@Employee.FirstName @Employee.LastName</h3>
+            <p><strong>Email:</strong> @Employee.Email</p>
+            <p><strong>Birth Date:</strong> @Employee.DateOfBrith.ToShortDateString()</p>
+            <p><strong>Department:</strong> @Employee.Department.DepartmentName</p>
+        </div>
+
+        <div class="card-footer text-center">
+            <a class="btn btn-primary" href="/EmployeeList">Back</a>
+            <a class="btn btn-warning" href="@($"/editemployee/{Employee.EmployeeId}")">Edit</a>
+            <a class="btn btn-danger" href="@($"/deleteemployee/{Employee.EmployeeId}")">Delete</a>
         </div>
     </div>
 }

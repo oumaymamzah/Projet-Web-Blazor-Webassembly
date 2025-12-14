@@ -32,26 +32,22 @@ namespace BlazorApp_EmployeeList.Pages
         public IMapper Mapper { get; set; }
 
         public EditEmployeeModel EditEmployeeModel { get; set; } = new EditEmployeeModel();
-
-        protected async override Task OnInitializedAsync()
+        protected override async Task OnInitializedAsync()
         {
             Employee = await EmployeeService.GetEmployee(int.Parse(Id));
             Departments = (await DepartmentService.GetDepartments()).ToList();
-            DepartmentId = Employee.DepartmentId?.ToString();
 
             Mapper.Map(Employee, EditEmployeeModel);
         }
 
+
         protected async Task HandleValidSubmit()
         {
-            EditEmployeeModel.DepartmentId = int.Parse(DepartmentId);
             Mapper.Map(EditEmployeeModel, Employee);
-            var result = await EmployeeService.UpdateEmployee(Employee);
-            if (result != null)
-            {
-                NavigationManager.NavigateTo("/EmployeeList");
-            }
+            await EmployeeService.UpdateEmployee(Employee);
+            NavigationManager.NavigateTo("/EmployeeList");
         }
+
 
         protected async Task Delete_Click()
         {

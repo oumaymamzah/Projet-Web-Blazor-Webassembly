@@ -15,10 +15,12 @@ public class EmployeeRepository : IEmployeeRepository
         return await appDbContext.Employees.ToListAsync();
     }
 
-    public async Task<Employee> GetEmployee(int employeeId)
+    public async Task<Employee> GetEmployee(int id)
     {
+        // Inclure le département
         return await appDbContext.Employees
-            .FirstOrDefaultAsync(e => e.EmployeeId == employeeId);
+                             .Include(e => e.Department)
+                             .FirstOrDefaultAsync(e => e.EmployeeId == id);
     }
 
     public async Task<Employee> AddEmployee(Employee employee)

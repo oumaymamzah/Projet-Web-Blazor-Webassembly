@@ -26,3 +26,33 @@ C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeWebAPI\MesCla
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.pdb
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.genruntimeconfig.cache
 C:\Users\LENOVO\source\repos\Projet Web Blazor Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\ref\MesClasses.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.deps.json
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.runtimeconfig.json
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.pdb
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.csproj.AssemblyReference.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.AssemblyInfoInputs.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.AssemblyInfo.cs
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.csproj.CoreCompileInputs.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.sourcelink.json
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\refint\MesClasses.dll
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.pdb
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.genruntimeconfig.cache
+D:\Tp8\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\ref\MesClasses.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.deps.json
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.runtimeconfig.json
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\bin\Debug\net8.0\MesClasses.pdb
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.sourcelink.json
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\refint\MesClasses.dll
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.pdb
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\MesClasses.genruntimeconfig.cache
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeWebAPI\MesClasses\obj\Debug\net8.0\ref\MesClasses.dll

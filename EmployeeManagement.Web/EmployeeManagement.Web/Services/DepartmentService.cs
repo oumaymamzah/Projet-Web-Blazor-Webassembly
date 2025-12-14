@@ -16,12 +16,12 @@ namespace BlazorApp_EmployeeList.services
 
         public async Task<IEnumerable<Department>> GetDepartments()
         {
-            return await httpClient.GetFromJsonAsync<Department[]>("api/departments");
+            return await httpClient.GetFromJsonAsync<Department[]>("api/Departments");
         }
 
         public async Task<Department> GetDepartment(int id)
         {
-            return await httpClient.GetFromJsonAsync<Department>($"api/departments/{id}");
+            return await httpClient.GetFromJsonAsync<Department>($"api/Departments/{id}");
         }
     }
 }

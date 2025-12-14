@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nDRVEAEPpC4=",
+  "dgSpecHash": "ua+mfuHbV08=",
   "success": true,
-  "projectFilePath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+  "projectFilePath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\LENOVO\\.nuget\\packages\\automapper\\10.1.1\\automapper.10.1.1.nupkg.sha512",
     "C:\\Users\\LENOVO\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\8.1.1\\automapper.extensions.microsoft.dependencyinjection.8.1.1.nupkg.sha512",

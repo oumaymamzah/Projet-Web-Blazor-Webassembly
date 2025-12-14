@@ -16,27 +16,27 @@ namespace BlazorApp_EmployeeList.services
 
         public async Task<IEnumerable<Employee>> GetEmployees()
         {
-            return await httpClient.GetFromJsonAsync<Employee[]>("api/employees");
+            return await httpClient.GetFromJsonAsync<Employee[]>("api/Employee");
         }
 
         public async Task<Employee> GetEmployee(int id)
         {
-            return await httpClient.GetFromJsonAsync<Employee>($"api/employees/{id}");
+            return await httpClient.GetFromJsonAsync<Employee>($"api/Employee/{id}");
         }
 
         public async Task<HttpResponseMessage> UpdateEmployee(Employee updatedEmployee)
         {
-            return await httpClient.PutAsJsonAsync($"api/employees/{updatedEmployee.EmployeeId}", updatedEmployee);
+            return await httpClient.PutAsJsonAsync($"api/Employee/{updatedEmployee.EmployeeId}", updatedEmployee);
         }
 
         public async Task<HttpResponseMessage> CreateEmployee(Employee newEmployee)
         {
-            return await httpClient.PostAsJsonAsync("api/employees", newEmployee);
+            return await httpClient.PostAsJsonAsync("api/Employee", newEmployee);
         }
 
         public async Task DeleteEmployee(int id)
         {
-            await httpClient.DeleteAsync($"api/employees/{id}");
+            await httpClient.DeleteAsync($"api/Employee/{id}");
         }
     }
 }

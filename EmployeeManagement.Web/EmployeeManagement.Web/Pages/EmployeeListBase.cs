@@ -9,15 +9,14 @@ namespace EmployeeManagement.Web.Pages
 {
     public class EmployeeListBase : ComponentBase
     {
-        [Inject]
-        public IEmployeeService EmployeeService { get; set; }
+        [Inject] public IEmployeeService EmployeeService { get; set; }
 
-        public IEnumerable<Employee> Employees { get; set; }
+        public List<Employee> Employees { get; set; } = new();
 
         protected override async Task OnInitializedAsync()
         {
-            Employees = (await EmployeeService.GetEmployees()).ToList();
+            var list = await EmployeeService.GetEmployees();
+            Employees = list?.ToList() ?? new List<Employee>();
         }
     }
 }
-

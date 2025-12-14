@@ -7,19 +7,16 @@ using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 
 var builder = WebAssemblyHostBuilder.CreateDefault(args);
+
 builder.RootComponents.Add<App>("#app");
 builder.RootComponents.Add<HeadOutlet>("head::after");
-
-// Remplace le port par celui de ton Web API
-builder.Services.AddHttpClient<IEmployeeService, EmployeeService>(client =>
+builder.Services.AddScoped(sp => new HttpClient
 {
-    client.BaseAddress = new Uri("https://localhost:7065/");
+    BaseAddress = new Uri("https://localhost:7193/")
 });
 
-builder.Services.AddHttpClient<IDepartmentService, DepartmentService>(client =>
-{
-    client.BaseAddress = new Uri("https://localhost:7065/");
-});
+builder.Services.AddScoped<IEmployeeService, EmployeeService>();
+builder.Services.AddScoped<IDepartmentService, DepartmentService>();
 
 // AutoMapper
 builder.Services.AddAutoMapper(typeof(EmployeeProfile));

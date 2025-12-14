@@ -1,0 +1,6 @@
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\ahmed.JPG
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\islem.JPG
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\mohamed.JPG
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\nophoto.jpg
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\safa.JPG
+C:\Users\LENOVO\source\repos\Projet-Web-Blazor-Webassembly\EmployeeManagement.Web\EmployeeManagement.Web\wwwroot\images\walid.JPG

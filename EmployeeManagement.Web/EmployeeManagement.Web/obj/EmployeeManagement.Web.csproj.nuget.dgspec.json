@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj": {}
+    "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj": {
+    "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
         "projectName": "EmployeeManagement.Models",
-        "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj": {
+    "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+        "projectUniqueName": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
         "projectName": "EmployeeManagement.Web",
-        "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+        "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
         "packagesPath": "C:\\Users\\LENOVO\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\obj\\",
+        "outputPath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Web\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -97,8 +97,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj": {
-                "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet Web Blazor Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj"
+              "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj": {
+                "projectPath": "C:\\Users\\LENOVO\\source\\repos\\Projet-Web-Blazor-Webassembly\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj"
               }
             }
           }

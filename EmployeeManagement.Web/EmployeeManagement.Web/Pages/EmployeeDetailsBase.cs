@@ -7,18 +7,15 @@ namespace BlazorApp_EmployeeList.Pages
 {
     public class EmployeeDetailsBase : ComponentBase
     {
-        public Employee Employee { get; set; } = new Employee();
+        [Inject] public IEmployeeService EmployeeService { get; set; }
 
-        [Inject]
-        public IEmployeeService EmployeeService { get; set; }
+        [Parameter] public int Id { get; set; }
 
-        [Parameter]
-        public string Id { get; set; }
+        public Employee Employee { get; set; }
 
-        protected async override Task OnInitializedAsync()
+        protected override async Task OnInitializedAsync()
         {
-            Id = Id ?? "1";
-            Employee = await EmployeeService.GetEmployee(int.Parse(Id));
+            Employee = await EmployeeService.GetEmployee(Id);
         }
     }
 }
